@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f5f8" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="description" content="A tiny birthday surprise for Kachiraa." />
+    <title>Hello Kachiraa — Birthday Surprise</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" href="./favicon.png" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand-mark" aria-label="Kachiraa surprise">
+          <span class="brand-spark">✦</span><span>k/</span>
+        </div>
+        <div class="topbar-status"><span class="status-dot"></span><span id="music-status">sound on</span></div>
+      </header>
+
+      <section class="screen screen-welcome is-active" data-screen="welcome" aria-labelledby="welcome-title">
+        <div class="welcome-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> a little something for you</p>
+          <h1 id="welcome-title">hello<br /><em>kachiraa!!</em></h1>
+          <div class="welcome-tail">
+            <p class="day-line">its ur day <span class="underline-squiggle">↗</span></p>
+            <p class="subcopy">a tiny portal made just for you.<br />take your time — there’s a surprise inside.</p>
+          </div>
+          <button class="primary-button" id="next-button" type="button">
+            <span>next</span><span class="button-arrow">↗</span>
+          </button>
+        </div>
+        <div class="welcome-orbit" aria-hidden="true">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="mini-star star-one">✦</div><div class="mini-star star-two">✦</div><div class="mini-star star-three">✦</div>
+          <div class="orbit-label">made with<br />a little magic</div>
+        </div>
+      </section>
+
+      <section class="screen screen-gift" data-screen="gift" aria-labelledby="gift-title" hidden>
+        <div class="gift-intro">
+          <p class="eyebrow"><span class="eyebrow-line"></span> step two / the good part</p>
+          <h2 id="gift-title">there’s a little<br /><em>something</em> here.</h2>
+          <p class="subcopy">press and hold the gift until<br />the ribbon gives in.</p>
+        </div>
+        <div class="gift-stage">
+          <div class="hold-hint"><span class="hold-icon">↓</span><span>press &amp; hold</span></div>
+          <button class="gift-button" id="gift-button" type="button" aria-label="Press and hold to open the gift">
+            <span class="gift-glow"></span><span class="gift-lid"><i></i></span><span class="gift-body"><i></i></span><span class="gift-bow bow-left"></span><span class="gift-bow bow-right"></span><span class="gift-ribbon"></span>
+          </button>
+          <div class="hold-progress" aria-hidden="true"><span id="hold-progress-bar"></span></div>
+          <p class="hold-status" id="hold-status">keep holding… <span>0%</span></p>
+        </div>
+      </section>
+
+      <section class="screen screen-reveal" data-screen="reveal" aria-labelledby="reveal-title" hidden>
+        <div class="reveal-confetti" id="confetti" aria-hidden="true"></div>
+        <div class="reveal-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> surprise unlocked</p>
+          <h2 id="reveal-title">you found<br /><em>the good part.</em></h2>
+          <div class="message-card">
+            <span class="card-star">✦</span>
+            <p class="reveal-message" id="reveal-message"></p>
+            <p class="reveal-note" id="reveal-note"></p>
+          </div>
+          <button class="music-button" id="music-button" type="button"><span class="music-icon">♫</span><span id="music-button-label">pause soundtrack</span></button>
+          <div class="powered-by" aria-label="Powered by Timbex and Mouna">
+            <span class="powered-label">powered by</span>
+            <div class="creator-profiles">
+              <div class="creator-profile">
+                <div class="profile-avatar" data-initials="T"><img src="./timbex.jpg" alt="Timbex profile photo" /></div>
+                <span>timbex.</span>
+              </div>
+              <div class="creator-profile">
+                <div class="profile-avatar" data-initials="M"><img src="./mouna.jpg" alt="Mouna profile photo" /></div>
+                <span>mouna</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal-seal" aria-hidden="true"><span>for<br />you</span><b>✦</b></div>
+      </section>
+
+      <footer class="page-footer"><span>14.12 / just because</span><span>swipe your own little story</span></footer>
+    </main>
+    <audio id="birthday-audio" loop preload="auto"></audio>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
